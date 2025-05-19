@@ -73,8 +73,7 @@ alias cov="npm run-script coverage"
 alias node='node --harmony'
 
 # Vim
-alias vi="nvim"
-alias iv="vim"
+alias vi="vim"
 
 # Titanium
 alias tios='titanium build --platform ios --device-family iphone'
@@ -97,3 +96,5 @@ alias rs="rails s -b 0.0.0.0"
 alias tx="tmuxinator"
 alias cmux="tmux new -n mux -s "
 alias kmux="tmux kill-session"
+
+alias staging="kubectl exec -t -i `kubectl get pods | grep angellist-web | awk '{print $1}'` -- /app/docker-entrypoint.sh bundle exec rails console"
